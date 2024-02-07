@@ -29,3 +29,5 @@ DDNSは、インターネット上のデバイスが動的に変わるIPアド�
 
 VSCodeでのデバッグの仕方
 https://qiita.com/Takakiri/items/41d0d1ed67e9505598a1
+
+![dipper：スクリプト構成図 のコピー](https://github.com/smileygames/dipper/assets/134200591/c8a209d2-296e-410b-90b7-6589eb494e63)
