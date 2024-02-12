@@ -2,23 +2,23 @@ ChatGPTより
 
 以下に、代表的な各Linuxディストリビューションで`dig`コマンドをインストールする方法を示します。
 
-### Ubuntu/Debian:
+### Ubuntu/Debian
 ```
 sudo apt update
 sudo apt install dnsutils
 ```
 
-### Fedora/CentOS:
+### Fedora/CentOS
 ```
 sudo dnf install bind-utils
 ```
 
-### Arch Linux:
+### Arch Linux
 ```
 sudo pacman -Syu bind-tools
 ```
 
-### OpenSUSE:
+### OpenSUSE
 ```
 sudo zypper install bind-utils
 ```
