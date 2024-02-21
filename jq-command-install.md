@@ -1,37 +1,84 @@
-`jq`コマンドは、JSONデータの解析や操作を行うための便利なツールです。`jq`は一般的にLinuxやmacOSなどのUnix系オペレーティングシステムで利用されます。
+`jq`コマンドは、各ディストリビューションに固有のパッケージマネージャーを使用してインストールできます。以下に、いくつかの一般的なディストリビューションでの`jq`のインストール方法を示します。
 
-`jq`をインストールする方法は、お使いのオペレーティングシステムによって異なります。
+### Debian / Ubuntu
 
-### Ubuntu / Debian:
-
-UbuntuやDebianなどのディストリビューションでは、`apt`を使って`jq`をインストールできます。
+DebianやUbuntuなどのディストリビューションでは、`apt`パッケージマネージャーを使用して`jq`をインストールできます。
 
 ```bash
 sudo apt update
 sudo apt install jq
 ```
 
-### CentOS / RHEL:
+### CentOS / RHEL
 
-CentOSやRHELなどのディストリビューションでは、`yum`を使って`jq`をインストールできます。
+CentOSやRHELなどのRed Hat系ディストリビューションでは、`yum`や`dnf`を使用して`jq`をインストールできます。
 
 ```bash
 sudo yum install epel-release   # epelリポジトリを追加（必要な場合）
 sudo yum install jq
 ```
 
-### macOS:
+または:
 
-macOSでは、Homebrewを使って`jq`をインストールできます。
+```bash
+sudo dnf install jq
+```
 
-1. Homebrewをインストールしていない場合は、[Homebrewの公式サイト](https://brew.sh/index_ja)からインストールします。
+### Fedora
 
-2. インストールが完了したら、次のコマンドで`jq`をインストールします。
+Fedoraディストリビューションでは、`dnf`パッケージマネージャーを使用して`jq`をインストールできます。
+
+```bash
+sudo dnf install jq
+```
+
+### macOS
+
+macOSでは、Homebrewパッケージマネージャーを使用して`jq`をインストールできます。Homebrewがインストールされていない場合は、[Homebrewのウェブサイト](https://brew.sh/)からインストールできます。
 
 ```bash
 brew install jq
 ```
 
-これで`jq`がインストールされ、利用できるようになります。
+### Arch Linux
 
-他のUnix系オペレーティングシステムにおいても、各ディストリビューションのパッケージマネージャを使って`jq`をインストールできる場合があります。また、ソースコードから`jq`をビルドしてインストールすることも可能ですが、一般的にはパッケージマネージャを利用する方法が簡単で推奨されます。
+Arch Linuxでは、`pacman`パッケージマネージャーを使用して`jq`をインストールできます。
+
+```bash
+sudo pacman -S jq
+```
+
+### Alpine Linux
+
+Alpine Linuxでは、`apk`パッケージマネージャーを使用して`jq`をインストールできます。
+
+```bash
+sudo apk update
+sudo apk add jq
+```
+
+### openSUSE
+
+openSUSEでは、`zypper`パッケージマネージャーを使用して`jq`をインストールできます。
+
+```bash
+sudo zypper install jq
+```
+
+### FreeBSD
+
+FreeBSDでは、`pkg`パッケージマネージャーを使用して`jq`をインストールできます。
+
+```bash
+sudo pkg install jq
+```
+
+### NetBSD
+
+NetBSDでは、`pkgin`パッケージマネージャーを使用して`jq`をインストールできます。
+
+```bash
+sudo pkgin install jq
+```
+
+これらは一般的なディストリビューションやオペレーティングシステムのインストール方法です。ご利用の環境に合わせて適切なコマンドを使用してください。
