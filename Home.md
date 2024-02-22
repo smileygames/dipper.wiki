@@ -10,6 +10,7 @@
 - メール通知機能の追加。（[オプション](https://github.com/smileygames/dipper/wiki/%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%81%E4%BF%A1%E3%81%AE%E4%BB%95%E6%96%B9)）コンフィグファイルに追加されているコメントアウトを外して使用。
 - 🆙アドレスキャッシュ機能の追加（オプション）初期時無効。コンフィグファイルIP_CACHE_TIMEの値を変えることで機能する。
 
+<br>
 
 VSCodeでのデバッグの仕方
 https://qiita.com/Takakiri/items/41d0d1ed67e9505598a1
