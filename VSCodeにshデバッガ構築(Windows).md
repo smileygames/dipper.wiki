@@ -1,0 +1,1 @@
+[VSCodeにshデバッガ構築してデバッグする方法(Windows)](https://yuyablogs.com/sh-debug/)
