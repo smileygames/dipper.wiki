@@ -1,1 +1,0 @@
-[VS Code の integrated terminal で WSL を使うための設定](https://hassiweb.gitlab.io/memo/docs/memo/vs-code/vscode-wsl-terminal/)
