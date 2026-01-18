@@ -1,1 +1,0 @@
-[Bash × bats × VS Codeでbashの単体テスト環境を構築してみた](https://www.kinakomotitti.net/entry/2018/07/04/222556)
